@@ -25,7 +25,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     stylix = {
-      url = "github:nix-community/stylix";
+      url = "github:nix-community/stylix/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     impermanence = {
@@ -48,7 +48,12 @@
   };
 
   outputs =
-    { self, nixpkgs, ... }@inputs:
+    {
+      self,
+      nixpkgs,
+      nixpkgs-unstable,
+      ...
+    }@inputs:
     let
       inherit (self) outputs;
       systems = [
@@ -61,7 +66,7 @@
     {
       packages = forAllSystems (system: import ./pkgs nixpkgs.legacyPackages.${system});
       formatter = forAllSystems (system: nixpkgs.legacyPackages.${system}.nixfmt);
-      devShells = forAllSystems (system: import ./shell.nix nixpkgs.legacyPackages.${system});
+      devShells = forAllSystems (system: import ./shell.nix nixpkgs-unstable.legacyPackages.${system});
 
       # package modifications
       overlays = import ./overlays { inherit inputs; };

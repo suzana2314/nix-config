@@ -29,7 +29,7 @@ in
   stylix = {
     enable = true;
     autoEnable = false;
-    enableReleaseChecks = false;
+    enableReleaseChecks = true;
     base16Scheme = theme;
     polarity = polarity;
     image = resolvedWallpaper;
