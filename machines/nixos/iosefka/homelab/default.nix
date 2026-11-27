@@ -48,6 +48,12 @@ in
         enable = true;
         klipperSettings = import ./printer { inherit lib config; };
       };
+
+      glance-agent = {
+        enable = true;
+        tokenFile = config.sops.secrets."glance/environmentFile".path;
+        url = "${config.networking.hostName}-glance.${config.homelab.baseDomain}";
+      };
     };
   };
 
@@ -55,5 +61,6 @@ in
     "cloudflare/dnsCredentials" = mkUserSecret config.users.users.acme.name;
     "node-exporter/environmentFile" = mkSecret;
     "caddy/environmentFile" = mkSecret;
+    "glance/environmentFile" = mkSecret;
   };
 }

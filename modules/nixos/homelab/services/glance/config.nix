@@ -95,6 +95,13 @@ in
                     _secret = cfg.apiToken;
                   };
                 }
+                {
+                  type = "remote";
+                  url = makeUrl "iosefka-glance";
+                  token = {
+                    _secret = cfg.apiToken;
+                  };
+                }
               ];
             }
           ];

@@ -81,7 +81,7 @@ in
 
       glance = {
         enable = true;
-        apiToken = config.sops.secrets."glance/byrgenwerthApitoken".path;
+        apiToken = config.sops.secrets."glance/agentApiToken".path;
       };
 
       miniflux = {
@@ -167,7 +167,7 @@ in
     "storagebox-exporter/environmentFile" = mkSecret;
     "node-exporter/environmentFile" = mkSecret;
     "caddy/environmentFile" = mkSecret;
-    "glance/byrgenwerthApitoken" = mkSecret;
+    "glance/agentApiToken" = mkSecret;
     "alertmanager/gtfy" = mkSecret;
     "miniflux/environmentFile" = mkSecret;
     "newt/environmentFile" = mkSecret;
