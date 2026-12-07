@@ -1,7 +1,6 @@
 {
   config,
   lib,
-  pkgs,
   ...
 }:
 let
@@ -29,10 +28,6 @@ in
     services.${service} = {
       enable = true;
       inherit (homelab) user group;
-      package =
-        lib.warnIf (lib.versionAtLeast pkgs.jellyfin.version pkgs.unstable.jellyfin.version)
-          "${service}: stable now ships ${pkgs.jellyfin.version}, drop the unstable override"
-          pkgs.unstable.jellyfin;
     };
     services.caddy.virtualHosts."${cfg.url}" = {
       useACMEHost = homelab.baseDomain;

@@ -45,10 +45,12 @@ in
       inherit (cfg) environmentFile;
       settings = {
         MusicFolder = cfg.musicDir;
+        services.navidrome.settings.Plugins.Enabled = true;
       };
-      plugins = with pkgs.navidromePlugins; [
-        listenbrainz-daily-playlist
-      ];
+      withPlugins = p: [ p.listenbrainz-daily-playlist ];
+      # plugins = with pkgs.navidromePlugins; [
+      #   listenbrainz-daily-playlist
+      # ];
     };
     services.caddy.virtualHosts."${cfg.url}" = {
       useACMEHost = homelab.baseDomain;

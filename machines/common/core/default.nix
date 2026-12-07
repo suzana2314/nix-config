@@ -58,5 +58,6 @@ in
   environment.systemPackages = with pkgs; [
     rsync
     nitch
+    dix
   ];
 }

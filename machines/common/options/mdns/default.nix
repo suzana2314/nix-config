@@ -2,10 +2,14 @@
   services.avahi = {
     enable = true;
     nssmdns4 = true;
-    reflector = true;
-    publish = {
-      enable = true;
-      addresses = true;
+    settings = {
+      reflector = {
+        enable-reflector = true;
+      };
+      publish = {
+        disable-publishing = false;
+        publish-addresses = true;
+      };
     };
   };
 }

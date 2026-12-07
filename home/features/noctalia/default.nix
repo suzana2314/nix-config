@@ -1,10 +1,9 @@
-{ inputs, config, ... }:
+{ config, ... }:
 let
   inherit (config.stylix.fonts) monospace;
 in
 {
   imports = [
-    inputs.noctalia.homeModules.default
     ./bar.nix
     ./theme.nix
   ];

@@ -18,8 +18,6 @@
       ssh-to-age
       prek
       ty
-      opentofu
-      tofu-ls
     ];
 
     shellHook = ''

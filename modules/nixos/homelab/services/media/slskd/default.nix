@@ -64,10 +64,6 @@ in
     services.${service} = {
       enable = true;
       inherit (homelab) user group;
-      package =
-        lib.warnIf (lib.versionAtLeast pkgs.slskd.version pkgs.unstable.slskd.version)
-          "${service}: stable now ships ${pkgs.slskd.version}, drop the unstable override"
-          pkgs.unstable.slskd;
       environmentFile = cfg.environmentFile;
       domain = null;
       settings = {
@@ -83,9 +79,9 @@ in
             "!${cfg.musicDir}/.beets"
           ];
           filters = [
-            "\.ini$"
+            ".ini$"
             "Thumbs.db$"
-            "\.DS_Store$"
+            ".DS_Store$"
           ];
         };
         integrations.scripts.slskd-import-files = {
