@@ -7,13 +7,13 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "subtui";
-  version = "2.14.3";
+  version = "2.15.0";
 
   src = fetchFromGitHub {
     owner = "MattiaPun";
     repo = "subtui";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-LuiWdTfuUsIPV3RhMup6XegZaATFko8cIPI0Xe/O2Sc=";
+    hash = "sha256-nTu8ucld8rDa3WP4eqkkOe3diNzs7MY90QRKl3Kmm0E=";
   };
 
   vendorHash = "sha256-ZI6K3EupgqPvE1ixd7VpJ9cvND0rwcrvRcPfbdjjK+U=";
