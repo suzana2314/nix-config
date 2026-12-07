@@ -57,4 +57,4 @@ sync $host:
 
 [group('deploy')]
 deploy $host: (sync host)
-  nixos-rebuild switch --flake .#{{host}} --target-host {{host}} --no-reexec --sudo
+  nh os switch . --hostname {{host}} --target-host {{host}} --elevation-strategy=empty-password
