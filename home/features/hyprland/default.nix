@@ -50,6 +50,7 @@
     export QT_CURSOR_SIZE=16
     export XDG_SCREENSHOTS_DIR=${config.xdg.userDirs.pictures}
     export NIXOS_OZONE_WL=1
+    export GDK_WAYLAND_DISABLE=ext_background_effect_manager_v1
   '';
 
   wayland.windowManager.hyprland = {
