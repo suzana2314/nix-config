@@ -88,6 +88,26 @@
         "url": "https://codeberg.org/suzana2314/bookdav.git"
       }
     },
+    "calsync": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797803860,
+        "narHash": "sha256-PBNwk2xihXCHFK8P1FBs0ShYzYaixdOMVVupKzRngtQ=",
+        "ref": "refs/heads/master",
+        "rev": "556a5dc7f838b567b5b879564c2a4c8216fe7dd4",
+        "revCount": 12,
+        "type": "git",
+        "url": "https://codeberg.org/suzana2314/calsync.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/suzana2314/calsync.git"
+      }
+    },
     "crane": {
       "locked": {
         "lastModified": 1781825982,
@@ -305,10 +325,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795783930,
-        "narHash": "sha256-TzzH3ngkVPbK9csu7FTnD50VuDLvypB1SzbzOY3Wg5w=",
+        "lastModified": 1797803938,
+        "narHash": "sha256-f/W/TFhER7kFNWa/xckxFTF0oh+StTPcE1MXUtJYD5w=",
         "ref": "master",
-        "rev": "b9be58ee90c07368fd06fbfda95e1c4826c6b1f4",
+        "rev": "d59770f826777d6ad443b68b97e49537afcf6d6c",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@codeberg.org/suzana2314/nix-secrets.git"
@@ -418,6 +438,7 @@
     "root": {
       "inputs": {
         "bookdav": "bookdav",
+        "calsync": "calsync",
         "disko": "disko",
         "home-manager": "home-manager",
         "impermanence": "impermanence",
