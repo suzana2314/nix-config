@@ -25,6 +25,7 @@
   };
 
   imports = [
+    ./calsync
     ./ddns
     ./dns
     ./esphome
@@ -51,7 +52,6 @@
     ./webdav
     ./endurain
     ./satisfactory
-    ./holiday-sync
     ./klipper
   ];
 }

@@ -41,6 +41,10 @@
       url = "git+https://codeberg.org/suzana2314/bookdav.git";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    calsync = {
+      url = "git+https://codeberg.org/suzana2314/calsync.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

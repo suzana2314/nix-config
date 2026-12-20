@@ -94,12 +94,6 @@ in
         passwdFile = config.sops.secrets."radicale/passwdFile".path;
       };
 
-      holiday-sync = {
-        enable = true;
-        environmentFile = config.sops.secrets."holiday-sync/environmentFile".path;
-        calendarName = "Holidays";
-      };
-
       webdav = {
         enable = true;
         users = import ./webdav.nix;
@@ -114,6 +108,11 @@ in
       endurain = {
         enable = true;
         environmentFile = config.sops.secrets."endurain/environmentFile".path;
+      };
+
+      calsync = {
+        enable = true;
+        passwordFile = config.sops.secrets."calsync/passwordFile".path;
       };
 
       grafana = {
@@ -173,6 +172,6 @@ in
     "newt/environmentFile" = mkSecret;
     "readeck/environmentFile" = mkSecret;
     "endurain/environmentFile" = mkSecret;
-    "holiday-sync/environmentFile" = mkSecret;
+    "calsync/passwordFile" = mkSecret;
   };
 }
