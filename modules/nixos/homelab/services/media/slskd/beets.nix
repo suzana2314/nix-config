@@ -16,6 +16,7 @@ let
     directory = "${config.homelab.services.slskd.musicDir}";
     library = "${config.homelab.services.slskd.musicDir}/.beets/beets.db";
     plugins = [
+      "musicbrainz"
       "duplicates"
       "embedart"
       "fetchart"
