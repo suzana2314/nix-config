@@ -17,7 +17,7 @@ in
     viAlias = true;
     vimAlias = true;
 
-    plugins = with pkgs.unstable.vimPlugins; [
+    plugins = with pkgs.vimPlugins; [
       nvim-treesitter.withAllGrammars
       telescope-nvim
       telescope-ui-select-nvim
@@ -40,8 +40,7 @@ in
     withRuby = false;
     withNodeJs = false;
 
-    extraConfig = ''
-      lua << EOF
+    initLua = ''
       ${builtins.readFile config/options.lua}
       ${builtins.readFile config/mappings.lua}
       ${builtins.readFile config/lsp.lua}
