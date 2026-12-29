@@ -55,12 +55,6 @@ in
   };
 
   config = lib.mkIf cfg.enable {
-
-    nixpkgs.config.permittedInsecurePackages = [
-      "dotnet-sdk-6.0.428"
-      "aspnetcore-runtime-6.0.36"
-    ];
-
     systemd.tmpfiles.rules = [
       "d ${cfg.mediaDir} 0755 ${homelab.user} ${homelab.group} -"
       "d ${cfg.mediaDir}/media 0755 ${homelab.user} ${homelab.group} -"
